@@ -1,8 +1,8 @@
-# kshv.dpdns.org
+# kshvvvv.github.io
 
 My personal portfolio — hand-written HTML, CSS and JavaScript, hosted free on GitHub Pages.
 
-**Live:** https://kshv.dpdns.org/ (https://kshvvvv.github.io/ redirects here)
+**Live:** https://kshvvvv.github.io/
 
 ## What's here
 
@@ -35,4 +35,4 @@ python -m http.server 8000
 
 ## Deploy
 
-Pushes to `main` are published automatically by GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root). The custom domain `kshv.dpdns.org` is set via the `CNAME` file and Cloudflare DNS.
+Pushes to `main` are published automatically by GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root) at `https://kshvvvv.github.io/`, with no custom domain.

@@ -1,4 +1,4 @@
-/* Keshav — kshvvvv.github.io
+/* kshvvvv — kshvvvv.github.io
    Small, dependency-free interactions. Everything degrades gracefully. */
 (() => {
   'use strict';

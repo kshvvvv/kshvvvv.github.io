@@ -1,4 +1,4 @@
-/* kshvvvv — kshvvvv.github.io
+/* kshvvvv — kshv.dpdns.org
    Small, dependency-free interactions. Everything degrades gracefully. */
 (() => {
   'use strict';

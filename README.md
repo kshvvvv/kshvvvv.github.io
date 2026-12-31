@@ -1,38 +1,26 @@
-# kshvvvv.github.io
+# Keshav · [kshvvvv.github.io](https://kshvvvv.github.io/)
 
-My personal portfolio — hand-written HTML, CSS and JavaScript, hosted free on GitHub Pages.
-
-**Live:** https://kshvvvv.github.io/
-
-## What's here
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Single-page site: hero, about, now, projects, connect |
-| `styles.css` | Ink & undertone design system — monochrome chrome with deeper colour hints |
-| `main.js` | Typing rotator, IST clock, cursor spotlight, scroll progress, line-mask and clip-path reveals, phone dashboard motion, nav spy |
-| `404.html` | Custom not-found page |
-| `assets/favicon.svg` | Monogram favicon |
-| `assets/og.png` | 1200 × 630 social share card |
-| `.nojekyll` | Tells GitHub Pages to serve files as-is |
-
-## Design notes
-
-- **Monochrome first.** Near-black `#0A0A0B`, bone white `#F2F2F0`, hairline borders. Colour only appears as low-opacity deep indigo, teal and plum light in the hero aurora and hover glows.
-- **Type.** Geist and Geist Mono (Google Fonts) with system fallbacks — the same family Axiom uses.
-- **No dependencies, no trackers.** One external request (fonts), zero third-party JavaScript.
-- **Accessible by default.** Semantic landmarks, skip link, visible focus states, `prefers-reduced-motion` support, responsive down to small phones.
-- **Quiet motion.** One-time hero entrance, line-mask text reveals, a clip-path project wipe and a dashboard that animates once on scroll-in. No libraries, and everything stays visible with JS disabled.
+My personal portfolio, featuring [Axiom](https://github.com/kshvvvv/AXIOM), the study app I’m building while preparing for JEE.
 
 ## Preview locally
 
-Open `index.html` in a browser, or serve the folder:
+Open `index.html` directly, or serve this directory as the site root to test absolute links on the 404 page. With Node.js installed:
 
-```powershell
-python -m http.server 8000
-# then visit http://localhost:8000
+```sh
+npx serve .
 ```
 
-## Deploy
+There’s no build step, tracking script or third-party runtime dependency. GitHub Pages publishes the root of `main` as static files (`.nojekyll`).
 
-Pushes to `main` are published automatically by GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root) at `https://kshvvvv.github.io/`, with no custom domain.
+## How it works
+
+- `index.html` contains the profile, Axiom gallery, learning links and contact details. The download button points to the [latest release](https://github.com/kshvvvv/AXIOM/releases/latest) so it stays current.
+- `styles.css` handles the responsive layout, local fonts and reduced-motion styles. `404.html` shares the same stylesheet.
+- `main.js` updates the India clock and section navigation, swaps screenshots and opens a native dialog. Press Escape to close the preview. Without JavaScript, the gallery links open image files directly.
+- `knots.js` projects three parametric curves onto a 2D canvas. Drag the figure or focus it and use the arrow keys to rotate. Space toggles rotation; the side buttons switch curves. Animation stops offscreen and starts paused with reduced motion enabled. `assets/trefoil.webp` is the static fallback.
+
+## Assets
+
+The Axiom mark and screenshots come from the Axiom project, using sample study data. The 1200 × 630 share card in `assets/og.png` uses the same trefoil as the homepage.
+
+[Geist](assets/geist-LICENSE.txt) and [Geist Mono](assets/geist-mono-LICENSE.txt) are self-hosted Latin WOFF2 files from Fontsource, licensed under the SIL Open Font License 1.1.

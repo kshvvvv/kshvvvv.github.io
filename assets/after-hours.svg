@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" fill="none">
+  <title>After hours — an unfurling sculpture</title>
+  <desc>Four broad silver and sage ribbons, curled into an asymmetric sculptural bloom with deep graphite folds. Original vector artwork with transparent surroundings.</desc>
+  <defs>
+    <linearGradient id="upper" x1="321" y1="151" x2="573" y2="498" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#363836"/><stop offset=".14" stop-color="#8F918D"/><stop offset=".25" stop-color="#DCDDDB"/><stop offset=".34" stop-color="#B2B4AF"/><stop offset=".46" stop-color="#5D605A"/><stop offset=".64" stop-color="#C8CAC5"/><stop offset=".72" stop-color="#E2E3E0"/><stop offset=".84" stop-color="#7A7E77"/><stop offset="1" stop-color="#2F322D"/>
+    </linearGradient>
+    <linearGradient id="upperInner" x1="346" y1="221" x2="520" y2="414" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B2E2A"/><stop offset=".17" stop-color="#6F736C"/><stop offset=".36" stop-color="#B0B4AC"/><stop offset=".43" stop-color="#DFE1DD"/><stop offset=".5" stop-color="#858A81"/><stop offset=".61" stop-color="#333730"/><stop offset="1" stop-color="#181A17"/>
+    </linearGradient>
+    <linearGradient id="upperLip" x1="312" y1="168" x2="471" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDBFBB"/><stop offset=".16" stop-color="#EAEAE8"/><stop offset=".34" stop-color="#959891"/><stop offset=".7" stop-color="#5D615B"/><stop offset="1" stop-color="#242722"/>
+    </linearGradient>
+    <linearGradient id="right" x1="637" y1="279" x2="661" y2="571" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8D9D6"/><stop offset=".13" stop-color="#A6A9A3"/><stop offset=".31" stop-color="#525550"/><stop offset=".44" stop-color="#C4C7C1"/><stop offset=".5" stop-color="#E7E7E5"/><stop offset=".61" stop-color="#999C94"/><stop offset=".8" stop-color="#42463E"/><stop offset="1" stop-color="#1F221D"/>
+    </linearGradient>
+    <linearGradient id="rightInner" x1="639" y1="311" x2="697" y2="452" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#222520"/><stop offset=".31" stop-color="#454A42"/><stop offset=".5" stop-color="#8E9488"/><stop offset=".56" stop-color="#C5C8C0"/><stop offset=".64" stop-color="#5C6158"/><stop offset="1" stop-color="#1F231D"/>
+    </linearGradient>
+    <linearGradient id="rightLip" x1="634" y1="250" x2="749" y2="362" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E3E4E1"/><stop offset=".23" stop-color="#ABAEA7"/><stop offset=".5" stop-color="#595D55"/><stop offset=".79" stop-color="#2F342C"/><stop offset="1" stop-color="#1E211C"/>
+    </linearGradient>
+    <linearGradient id="left" x1="151" y1="432" x2="507" y2="547" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#656962"/><stop offset=".14" stop-color="#CACCC7"/><stop offset=".24" stop-color="#E9EAE7"/><stop offset=".33" stop-color="#969A92"/><stop offset=".47" stop-color="#595E55"/><stop offset=".58" stop-color="#B4B7AF"/><stop offset=".69" stop-color="#DFE1DD"/><stop offset=".76" stop-color="#81867B"/><stop offset="1" stop-color="#2E342C"/>
+    </linearGradient>
+    <linearGradient id="leftUnder" x1="253" y1="456" x2="282" y2="568" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C1C5BD"/><stop offset=".12" stop-color="#878D82"/><stop offset=".33" stop-color="#3A4036"/><stop offset=".61" stop-color="#1A1E18"/><stop offset="1" stop-color="#444941"/>
+    </linearGradient>
+    <linearGradient id="leftLip" x1="158" y1="455" x2="235" y2="490" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9EAE8"/><stop offset=".26" stop-color="#B7BBB3"/><stop offset=".59" stop-color="#71776C"/><stop offset="1" stop-color="#32382F"/>
+    </linearGradient>
+    <linearGradient id="lower" x1="371" y1="574" x2="578" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C312A"/><stop offset=".17" stop-color="#84897F"/><stop offset=".3" stop-color="#DDDFDB"/><stop offset=".36" stop-color="#ECECEA"/><stop offset=".48" stop-color="#ACB0A8"/><stop offset=".62" stop-color="#585E52"/><stop offset=".82" stop-color="#9EA399"/><stop offset="1" stop-color="#40473C"/>
+    </linearGradient>
+    <linearGradient id="lowerInner" x1="423" y1="602" x2="493" y2="766" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#191C18"/><stop offset=".36" stop-color="#3D433A"/><stop offset=".53" stop-color="#90968A"/><stop offset=".67" stop-color="#CDD0C9"/><stop offset=".77" stop-color="#6D7467"/><stop offset="1" stop-color="#282D26"/>
+    </linearGradient>
+    <linearGradient id="lowerLip" x1="439" y1="723" x2="540" y2="739" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DEE0DC"/><stop offset=".25" stop-color="#A5A99F"/><stop offset=".45" stop-color="#5E6458"/><stop offset=".82" stop-color="#2F362C"/><stop offset="1" stop-color="#1C211A"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="250" y1="140" x2="692" y2="723" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F0EE" stop-opacity=".73"/><stop offset=".51" stop-color="#E0E2DD" stop-opacity=".55"/><stop offset="1" stop-color="#BDC2B6" stop-opacity=".18"/>
+    </linearGradient>
+    <radialGradient id="heart" cx="0" cy="0" r="1" gradientTransform="translate(476 499) rotate(95) scale(100 76)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E100D"/><stop offset=".59" stop-color="#1B1E19"/><stop offset="1" stop-color="#41473E"/>
+    </radialGradient>
+    <filter id="patina" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="2" stitchTiles="stitch" result="grain"/>
+      <feColorMatrix in="grain" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".075"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in" result="texture"/>
+      <feBlend in="SourceGraphic" in2="texture" mode="soft-light"/>
+    </filter>
+  </defs>
+  <g filter="url(#patina)">
+    <!-- Tall rear ribbon: a rounded rolled lip opens into a broad twisted plane. -->
+    <path d="M494 553C477 486 420 449 363 390C309 333 280 272 294 212C310 145 372 111 437 133C478 147 502 181 494 207C484 239 446 225 421 207C399 191 378 200 384 232C392 278 452 301 487 349C529 406 537 476 527 541Z" fill="url(#upper)"/>
+    <path d="M494 553C476 485 420 449 363 390C316 341 288 282 297 229C305 185 342 164 378 167C417 170 452 208 480 214C452 222 437 216 421 207C399 191 378 200 384 232C392 278 452 301 487 349C524 399 516 473 494 553Z" fill="url(#upperInner)"/>
+    <path d="M297 229C299 186 337 154 378 157C421 160 452 199 479 202C488 203 492 197 491 187C501 209 485 224 467 220C434 214 410 183 378 180C338 175 311 192 297 229Z" fill="url(#upperLip)"/>
+    <path d="M297 229C307 185 341 164 378 167C419 170 452 208 480 214" stroke="url(#edge)" stroke-width="1.4"/>
+    <path d="M384 232C392 278 452 301 487 349C516 389 522 432 518 465" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M310 261C312 301 340 343 374 377" stroke="#E8E9E6" stroke-opacity=".16" stroke-width="1"/>
+
+    <!-- Rear right ribbon rolls outward, then returns as a darker concave face. -->
+    <path d="M488 536C541 458 599 438 629 387C652 349 645 316 641 287C638 264 652 244 678 248C716 254 750 286 756 326C764 379 735 424 691 470C639 524 591 564 528 592Z" fill="url(#right)"/>
+    <path d="M488 536C541 458 599 438 629 387C652 349 645 316 641 287C648 317 672 337 695 341C724 346 743 334 744 312C756 355 735 398 699 436C645 494 586 540 528 592Z" fill="url(#rightInner)"/>
+    <path d="M641 287C638 264 652 244 678 248C716 254 750 286 756 326C745 345 729 355 707 350C674 343 650 322 641 287Z" fill="url(#rightLip)"/>
+    <path d="M641 287C651 314 672 337 695 341C724 346 743 334 744 312" stroke="url(#edge)" stroke-width="1.4"/>
+    <path d="M629 387C605 429 562 458 527 500" stroke="url(#edge)" stroke-width="1.3"/>
+    <path d="M745 349C742 381 714 418 685 449" stroke="#E0E2DD" stroke-opacity=".2" stroke-width="1"/>
+
+    <path d="M424 468C460 440 513 451 539 490C560 523 541 569 512 597C474 572 441 545 424 468Z" fill="url(#heart)"/>
+
+    <!-- Low left ribbon is a wide folded sheet with a curled, blunt outer end. -->
+    <path d="M506 528C438 484 386 436 316 418C250 402 190 423 160 461C139 488 143 518 165 528C185 537 209 525 226 510C250 489 270 481 298 490C352 507 393 554 463 575Z" fill="url(#left)"/>
+    <path d="M506 528C444 505 395 475 336 463C271 450 217 470 181 495C165 506 152 505 151 488C146 508 153 523 165 528C185 537 209 525 226 510C250 489 270 481 298 490C352 507 393 554 463 575Z" fill="url(#leftUnder)"/>
+    <path d="M160 461C143 483 143 504 156 512C174 522 196 502 216 489C243 471 268 467 295 474C266 460 239 462 215 475C196 485 180 502 167 496C156 491 157 476 160 461Z" fill="url(#leftLip)"/>
+    <path d="M151 488C152 505 165 506 181 495C217 470 271 450 336 463C395 475 444 505 506 528" stroke="url(#edge)" stroke-width="1.6"/>
+    <path d="M213 440C243 426 283 427 315 437" stroke="#EAEBE8" stroke-opacity=".25" stroke-width="1"/>
+    <path d="M270 481C297 481 331 497 354 513" stroke="#0F120F" stroke-opacity=".4" stroke-width="1"/>
+
+    <!-- Front ribbon hangs and curls back upward; its rolled end is deliberately rounded. -->
+    <path d="M524 516C510 571 452 603 429 655C412 695 425 743 459 765C491 787 537 768 551 740C562 716 550 694 530 694C510 694 506 714 493 717C482 718 476 701 484 681C502 638 546 605 554 563C558 539 546 520 524 516Z" fill="url(#lower)"/>
+    <path d="M524 516C511 572 452 603 429 655C411 699 429 744 459 765C435 724 448 690 470 658C497 620 529 595 537 563C541 544 534 526 524 516Z" fill="url(#lowerInner)"/>
+    <path d="M459 765C491 787 537 768 551 740C562 716 550 694 530 694C510 694 506 714 493 717C512 711 524 727 516 742C505 764 479 774 459 765Z" fill="url(#lowerLip)"/>
+    <path d="M524 516C511 572 452 603 429 655C416 688 423 720 439 742" stroke="url(#edge)" stroke-width="1.5"/>
+    <path d="M459 765C479 774 505 764 516 742C524 727 512 711 493 717" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M538 587C526 620 496 650 484 681" stroke="#E9EAE6" stroke-opacity=".19" stroke-width="1"/>
+  </g>
+</svg>

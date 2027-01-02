@@ -34,8 +34,9 @@ Browser checks reported for this revision:
 
 - [x] Final JavaScript syntax check and static validation passed: 2 HTML, 1 CSS, 2 SVG, 91 references and three font licenses. Temporary QA pages were removed before delivery. Repository whitespace validation passed.
 
-Remaining manual and publication checks:
+- [x] Portfolio implementation committed as ed3d7e5 and pushed to origin/main without force. The custom domain loaded the new spline, botanical bloom, twelve marks and Pause motion control; a 412px live preview also exposed Enable tilt with automatic motion and no horizontal overflow. This confirms publication of the artwork, not physical sensor behaviour.
+
+Remaining manual checks:
 
 - [ ] On a physical phone, check the sensor permission prompt, comfortable neutral calibration, portrait/landscape transitions, Disable tilt and background/resume behaviour.
 - [ ] Check the actual operating-system reduced-motion preference and screen-reader output. The fixture result above does not cover either.
-- [ ] Commit only task files and push to origin without force after verification. Verify GitHub Pages and the custom domain separately; a successful local preview or push does not by itself establish that this revision is live.

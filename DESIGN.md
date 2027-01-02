@@ -1,39 +1,41 @@
-# Portfolio redesign — After hours
+# Keshav — living ink
 
-Complete creative direction and publication to https://kshvvvv.is-a.dev/ are authorized. The rejected ivory/vermilion design was too bright and orderly. All four reference sites were visually inspected. Borrow compositional confidence, object-led storytelling and expressive scale, never their artwork or identity.
+## Approved direction
 
-## Exact implementation checklist before code
+The owner approved the lively ink artwork and requested a less awkward response plus optional phone tilt. Keep the intact Keshav name dominant at the start. Cursor input continuously changes the composition; the hero has no preset phases or click action. Retain small responsive elements behind the lettering, a distinct focal motif, and equal prominence for development and visual practice.
 
-- [x] Preserve static HTML/CSS/JS, CNAME, authentic Axiom assets, download/source/social/learning links. No invented projects.
-- [x] Palette: background #111310, raised surface #1B1E19, text #E1E1D8, secondary #A9AEA1, sage #BAC7A6, rule #373D32. No large pale surfaces or saturated accents. Screenshots stay unchanged.
-- [x] Type: local Instrument Serif regular/italic display, Geist body/nav, Geist Mono metadata at least 11px. Body 16px/1.7; desktop lead 21px, mobile 17px; hero clamp(140px,24vw,380px), with 29.5vw name on phones (94px at 320px); section heads clamp(64px,8vw,126px).
-- [x] Layout: max1440px, gutters56/32/22px; header76px desktop,68px mobile; desktop hero720px, mobile at least640px; section spacing140px desktop/88px mobile; breakpoints1100/760/480/360px.
-- [x] Hero: original unfurling metallic sculpture, huge layered serif name, personal intro, equally weighted development/visual links and direct nav. No math, glyph demo, loader, forced sound or artificial cursor.
-- [x] Artwork: assets/after-hours.svg,900x900, transparent surroundings, four broad asymmetric curled ribbons with blunt rolled ends, dark folds and restrained silver/sage highlights. Reuse a distinct crop for creative poster; identify it as site artwork, never a personal portfolio claim.
-- [x] Axiom: dark gallery,4 selectors,540px portrait sources, native modal, modifier-click fallback, Escape/focus return, existing download/source and factual motivation.
-- [x] Creative: full-size art-directed poster and video/Photoshop descriptions with equivalent visual weight; honest note that selected edits arrive later. About retains JEE and learning; contact retains3 socials.
-- [x] Motion:900ms single entrance, pointer tilt at most4deg and hero scroll drift at most32px, event-driven frames only. Reduced motion removes transforms/transitions/smooth scroll. No-JS content visible.
-- [x] Accessibility: skip, logical headings,44px controls, focus/contrast, descriptive images, no overflow320/412/768/1024/1536, short-screen and keyboard checks.
-- [x] Update index.html/styles.css/main.js/404.html/README.md/DESIGN.md/favicon.svg/og-editorial.png; add after-hours.svg. Retain local font/license additions and obsolete knot removals.
-- [x] Full reread; HTML/CSS/JS validation, links/assets, axe, browser desktop/mobile/dialog/selectors/no-JS/reduced-motion. Release procedure: commit only task files, push main without force, verify the live custom domain.
+Custom typography, colours and creative direction are authorized. Publication to kshvvvv.is-a.dev through the existing repository is authorized after verification. Preserve the student identity, authentic Axiom project and honest note that selected personal creative work will be added later.
 
-## Validation evidence
+## Implemented design
 
-- HTML Validate: index.html and 404.html passed with zero errors/warnings. CSSTree stylesheet/property validation and Node JavaScript syntax passed.
-- Full source reread and independent code review completed; tablet artwork overflow, navigation target widths and poster transition cascade fixed. Local asset paths, fragment targets and CNAME checked.
-- axe-core WCAG A/AA: zero violations,21 passed checks. One incomplete contrast rule covers two serif practice labels; actual sage/background contrast calculated as9.88:1 and geometry reviewed manually. Audit fixture reveals decorative entrance nodes before scanning.
-- Browser widths320,412,768,1024 and1536px had no horizontal document overflow after correction. A768x420 short viewport also passed geometry. Physical Pixel and Safari were not available. Browser viewport override screenshots were scaled unexpectedly by the extension, so phone geometry and computed styles were checked directly in addition to visual inspection.
-- Gallery: all4 selectors update image/description; portrait Academics and Home sources, native modal open/close, Escape and focus return verified. Modifier-click fallback reviewed in source.
-- Hero pointer response, once-only scroll reveal, hash target reveal and Silver/Sage mouse/keyboard controls verified. Light controls remain64x44px at320px. No continuous rendering loop, framework or runtime dependency. Final JavaScript roughly7.3KB uncompressed/2.3KB gzip; artwork10.2KB. These are file sizes, not device-memory measurements.
-- Reduced-motion stylesheet branch checked directly: native scroll auto, animation none, transition0s, sculpture transform none, pending reveal content visible. This tests the branch without changing the operating system preference.
-- No-JavaScript fixture: all content visible, lighting controls hidden and screenshot links intact. Matching404 and1200x630 share image inspected. No browser console errors in the normal preview.
-- Temporary audit fixtures removed before release.
+- Frame: maximum content width 1440px; 56/32/22px gutters; 76/68px header. The opening remains in normal document flow. Local Geist body text, Instrument Serif display type and Geist Mono metadata use black olive #171914, surface #23261F, ivory #DEDBCC, secondary #ADAE9F, sage #BFC8AF and rule #3A3F33. Botanical linework adds warm #C9A587.
+- Name: one accessible h1, with a static text fallback and decorative 1400×430 SVG enhancement. Both ink and outline echo follow the same continuous spline through SVG textPath elements. A 3.5 SVG-unit idle wave combines with a local pull bounded by 34 units; the intact word remains readable. Pointer coordinates also control local ink displacement, modest ink translation, echo offset/opacity and linework shape.
+- Supporting art: one seven-petalled botanical bloom with inner contour, stem and leaf; twelve small drawn marks behind the name. Marks have individual idle motion and spring repulsion/return. Their response uses 60/46-unit repulsion, .72 damping and proximity scaling up to 1.7. Orbit rotation stays within approximately ±2 degrees. Native scroll adds at most 4px lift and 1.5% vertical stretch. Entry is an 1100ms opacity/6px movement with a botanical stroke reveal.
+- Motion lifecycle: an approximately 30fps visible-artwork loop serves desktop and phone; desktop pointer input shapes the field, while non-precise-pointer layouts use a continuous automatic path. One ordinary 44px action button changes its label between Pause motion and Resume motion. Offscreen, hidden-page, paused and reduced-motion states stop the artwork loop and remove active displacement. Layout reads are cached on size/font/pageshow changes. No scroll interception, third-party runtime, canvas, WebGL, video or sound.
+- Phone tilt: Enable tilt is available only in a secure context with device-orientation support, the automatic interaction layout and no reduced-motion preference. Permission is requested only after the explicit action where required. Six samples calibrate a neutral holding position. Screen orientation rotates the mapping; a 22-degree clamp bounds it to ±560/155 SVG units. Large Euler-axis flips re-center. Disable tilt returns to automatic motion. Every calibration has a four-second reading timeout; a 2.5-second stale-reading timeout also restores automatic motion and offers retry. Sensors detach offscreen, while hidden or paused, and are disabled by reduced motion. Readings remain local to the page.
+- Fallbacks: without JavaScript, the static name and all content are visible, enhancement controls stay hidden and image links remain normal links. Reduced motion keeps a straight baseline and static decorations, disables tilt, and removes entry, scroll, transition and smooth-scroll effects. Focus/hash navigation reveals reached content immediately. Decorative SVG content has one accessible heading name rather than repeated announcements.
+- Portfolio: retain equal Code/Visuals destinations, student/JEE biography, coaching-at-5:30 motivation, genuine Axiom screenshots, source/release links, learning links and social destinations. The gallery keeps Home/Planner/Focus/Academics, portrait Home/Academics below 540px, modifier-click fallback, native dialog and focus return. The separate CUT / compose / REPEAT study retains three takes and its 44px Another take button. Selected video edits and Photoshop work are explicitly forthcoming.
+- Delivery: index.html, styles.css, main.js, README.md, DESIGN.md, 404.html, assets/favicon.svg and assets/og-editorial.png share the portfolio identity. Preserve CNAME, genuine gallery assets and local font licenses. Discarded concept pages are absent.
 
-## Interaction refinement requested before publication
+## Verification evidence
 
-- [x] Keep portfolio content primary and add visible, purposeful interaction with no new runtime dependency or media.
-- [x] Hero artwork responds to fine pointers with at most 4deg rotation and 12px lateral movement; settle in 450ms. Disable entirely for touch and reduced motion.
-- [x] Add two 44px lighting controls to the visual study: Silver (default) and Sage. Switch artwork tint/brightness and background over 500ms; show pressed state and preserve text contrast. Controls hidden without JavaScript. No autoplay or persistent state/storage.
-- [x] Reveal section headings, gallery, poster, about and contact once on entry using IntersectionObserver: 600ms, 18px travel, no stagger greater than 120ms. Observe only off-screen elements, unobserve once visible and disconnect after completion. Content stays visible without JavaScript and with reduced motion.
-- [x] Give links/arrows and primary actions restrained hover/focus feedback: arrows 3px, button at most 2px lift, 180–240ms. All functions remain keyboard/touch accessible.
-- [x] Read every modified file fully and repeat relevant syntax, accessibility, responsive and browser interaction checks before committing and publishing. No claim of measured device memory without profiling.
+Browser checks reported for this revision:
+
+- [x] Layouts at 320, 412, 768, 1024 and 1536px have no horizontal overflow; the full name remains readable.
+- [x] Desktop cursor input changes the local field, spline and spring marks continuously. Offscreen artwork stops, its displacement filter is removed and the displacement scale returns to zero.
+- [x] Pause/Resume motion freezes and restarts the artwork; the initial entrance is also stopped by pause.
+- [x] The narrow no-JavaScript page retains a static readable name and content.
+- [x] A forced reduced-motion fixture exercises the static branch. This is not a test of a physical operating-system preference.
+- [x] All four gallery selectors switch. The phone screenshot dialog closes with Escape and returns focus.
+- [x] Simulated orientation permission/calibration and opposite horizontal tilts move the field in the expected directions. Pause removes active sensing; resume re-calibrates. Missing/stale readings and denied permission restore automatic motion with retry feedback. These checks do not establish physical sensor behaviour.
+- [x] Simulated 90/270-degree screen rotations map pitch in opposite horizontal directions. Rotation followed by stopped readings triggers the calibration deadline and retry feedback.
+- [x] Latest phone preview reported no browser console errors or warnings.
+- [x] README.md and DESIGN.md were reread in full against the finished source and latest request. git diff --check -- README.md DESIGN.md passed.
+
+- [x] Final JavaScript syntax check and static validation passed: 2 HTML, 1 CSS, 2 SVG, 91 references and three font licenses. Temporary QA pages were removed before delivery. Repository whitespace validation passed.
+
+Remaining manual and publication checks:
+
+- [ ] On a physical phone, check the sensor permission prompt, comfortable neutral calibration, portrait/landscape transitions, Disable tilt and background/resume behaviour.
+- [ ] Check the actual operating-system reduced-motion preference and screen-reader output. The fixture result above does not cover either.
+- [ ] Commit only task files and push to origin without force after verification. Verify GitHub Pages and the custom domain separately; a successful local preview or push does not by itself establish that this revision is live.

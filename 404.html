@@ -4,20 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex">
+  <meta name="description" content="A small detour. Find your way back to Keshav’s personal workspace for code, visuals and curiosity.">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#111310">
+  <meta name="theme-color" content="#171914">
   <title>A small detour — Keshav</title>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/instrument-serif-italic.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <main class="not-found wrap">
+  <main id="main" class="not-found wrap" aria-labelledby="error-title">
     <a class="brand" href="/" aria-label="Keshav, back home">k<span class="brand-star" aria-hidden="true">✳</span></a>
     <div>
       <p class="error-number" aria-hidden="true">4<em>0</em>4.</p>
-      <h1>A small <em>detour.</em></h1>
+      <h1 id="error-title"><span class="sr-only">404: </span>A small <em>detour.</em></h1>
       <p>This page isn’t here. There’s more to see back home.</p>
-      <a class="button" href="/">Take me home ↗</a>
+      <a class="button" href="/">Take me home <span aria-hidden="true">↗</span></a>
     </div>
     <p class="mono">Sometimes curiosity takes a wrong turn.</p>
   </main>
